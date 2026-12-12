@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+chroma_db/
+chroma_store/
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+.env
+*.db-wal
+*.db-shm

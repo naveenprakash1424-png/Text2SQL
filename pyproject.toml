@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text2sql-sdk"
+version = "0.1.0"
+description = "A safety-focused Python SDK for generating and running SQL from natural-language questions."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = [
+    "requests>=2.31",
+    "sqlglot>=25",
+]
+
+[project.optional-dependencies]
+postgres = ["psycopg2-binary>=2.9"]
+mysql = ["PyMySQL>=1.1"]
+retrieval = [
+    "chromadb>=0.5",
+    "sentence-transformers>=3.0",
+]
+all = [
+    "psycopg2-binary>=2.9",
+    "PyMySQL>=1.1",
+    "chromadb>=0.5",
+    "sentence-transformers>=3.0",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
